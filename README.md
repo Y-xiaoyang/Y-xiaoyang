@@ -1,5 +1,4 @@
 ## ⚡News⚡ 🔭[My ORCID](https://orcid.org/0000-0003-2936-146X)🔭
-### 2026 paper:
 ### 2026 papers:
 
 **1. Xiaoyang Yuan, et al.** *"[CSQNet: A Query-Driven Channel-Spatial Attention Network for Infrared Small Target Detection](https://doi.org/10.1109/LGRS.2026.3676270)"* has been accepted by 🎯 **IEEE Geoscience and Remote Sensing Letters (GRSL)** 🎯, 2026. <img src="https://img.shields.io/badge/IEEE%20GRSL-2026%20Accepted-darkred?style=flat&logo=ieee&logoColor=white" width="150" style="vertical-align: middle;" />
@@ -20,7 +19,7 @@
 
 **9.** Yan Zhang, Xiaoyu Gong, **Xiaoyang Yuan**. *"[MGFNet: A Multi-Granularity Fusion Network with Coupling-Guided Sparse Routing for Hybrid EEG-fNIRS Decoding](https://doi.org/10.3390/s26113402)"* has been accepted by 🎯 **Sensors** 🎯, 2026. <img src="https://img.shields.io/badge/MDPI%20Sensors-2026%20Accepted-darkred?style=flat" width="150" style="vertical-align: middle;" />
 
-**10.** [Full author list]. *"[QTRNet](https://doi.org/10.1109/LGRS.2026.3759082)"* has been published online in 🎯 **IEEE Geoscience and Remote Sensing Letters (GRSL)** 🎯, 2026. <img src="https://img.shields.io/badge/IEEE%20GRSL-2026%20Early%20Access-darkred?style=flat&logo=ieee&logoColor=white" width="150" style="vertical-align: middle;" />
+**10.** Jinqi Li, Xiaopeng Hou, Kun Fang, **Xiaoyang Yuan**, Zhipeng Wang. *"[QTRNet: A Query-driven Target Representation Network for Infrared Small Target Detection](https://doi.org/10.1109/LGRS.2026.3759082)"* has been published online in 🎯 **IEEE Geoscience and Remote Sensing Letters (GRSL)** 🎯, 2026. <img src="https://img.shields.io/badge/IEEE%20GRSL-2026%20Early%20Access-darkred?style=flat&logo=ieee&logoColor=white" width="150" style="vertical-align: middle;" />
 
 ### 2025 paper:
 ***1. Xiaoyang Yuan, et al.** *"FDPF-Net: A Full-scale Dynamic Pyramid Fusion Network for Infrared Small Target Detection"* has been accepted by 🎯 **IEEE Transactions on Geoscience and Remote Sensing (TGRS)** 🎯, 2025.  <img src="https://img.shields.io/badge/IEEE%20TGRS-2025%20Accepted-darkred?style=flat&logo=ieee&logoColor=white" width="150" style="vertical-align: middle;" />  
